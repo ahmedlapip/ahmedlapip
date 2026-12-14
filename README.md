@@ -12,9 +12,13 @@ My interest in AI is driven by curiosity about how these models work, not just h
 
 ## Current work
 
-For my graduation project, we are developing a system that generates workflows, creates test cases and evaluates the generated workflows. My main focus is the evaluation module.
+**Wakodia — Independent Research Project**
 
-I'm also working on an Arabic-English Transformer model from scratch to understand its architecture and training in more depth.
+I'm developing a 50M-parameter Arabic-English GPT-2 model from scratch in PyTorch, including a custom BPE tokenizer. My goal is to understand the architecture and training process in more depth.
+
+**LexaFlow — Graduation Project**
+
+We are developing a system that generates executable n8n workflows, creates test cases, and evaluates the generated workflows. I'm leading the Evaluator module, working on benchmarking, execution feedback and identifying the causes of workflow failures.
 
 ## Selected projects
 
