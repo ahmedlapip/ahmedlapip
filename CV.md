@@ -1,6 +1,6 @@
 # Ahmed Labib Shalaby
 
-Cairo, Egypt · [GitHub](https://github.com/ahmedlapip) · [LinkedIn](https://www.linkedin.com/in/ahmed-shalaby)
+Cairo, Egypt · [GitHub](https://github.com/ahmedlapip) · [LinkedIn](https://www.linkedin.com/in/ahmed-a-a-labib)
 
 An undergraduate computer science student with a strong foundation in Artificial Intelligence and Machine Learning, driven by scientific curiosity and an interest in research.
 
